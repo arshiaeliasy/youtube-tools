@@ -1,0 +1,20 @@
+{
+  "source": "../tests/media/test-long.mp4",
+  "output_dir": "../output",
+  "shorts": [
+    {
+      "slug": "smoke-first-cut",
+      "start": "00:00:03",
+      "end": "00:00:09",
+      "title": "smoke test — plain render",
+      "subtitle": { "mode": "word", "burn": true }
+    },
+    {
+      "slug": "smoke-crop",
+      "start": "00:00:12",
+      "end": "00:00:17",
+      "title": "smoke test — crop fill",
+      "visual": { "mode": "crop" }
+    }
+  ]
+}

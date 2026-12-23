@@ -1,0 +1,19 @@
+{
+  "$comment": "translation.json — one object per spoken line. 'start'/'end' come from transcript.json; keep them so the dub lands on the right picture. Leave a target empty to skip that line (e.g. music or noise cue).",
+  "target_language": "fa-IR",
+  "voice": "fa_IR-amir-medium.onnx",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "source": "This is the part almost everyone gets wrong.",
+      "target": "این همون قسمتیه که تقریباً همه اشتباه می‌کنن."
+    },
+    {
+      "start": 3.5,
+      "end": 6.8,
+      "source": "You only need one change to fix it.",
+      "target": "فقط با یک تغییر حل می‌شه."
+    }
+  ]
+}

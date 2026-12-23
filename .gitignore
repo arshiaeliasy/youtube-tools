@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+models/
+input/
+output/
+work/
+*.mp4
+*.wav
+*.onnx
+*.bin
+.venv/

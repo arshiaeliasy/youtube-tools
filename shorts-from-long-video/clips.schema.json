@@ -1,0 +1,38 @@
+{
+  "$comment": "clips.json — the human (or assistant) edits this file, clips.py renders it. Times are HH:MM:SS or seconds, measured in the SOURCE video.",
+  "source": "input/my-long-video.mp4",
+  "output_dir": "output",
+  "shorts": [
+    {
+      "slug": "hook-the-mistake",
+      "start": "00:02:10",
+      "end": "00:02:52",
+      "title": "the one mistake almost everyone makes",
+      "caption": "Start here — 40 seconds that save you an hour.",
+      "hashtags": ["#shorts", "#tutorial", "#howto"],
+      "subtitle": {
+        "mode": "word",
+        "burn": true,
+        "position": "bottom",
+        "font_size": 84,
+        "primary_color": "&H00FFFFFF",
+        "highlight_color": "&H0000C8FF"
+      },
+      "visual": {
+        "mode": "blur-fill",
+        "zoom": 1.0,
+        "bgm": null,
+        "bgm_db": -26
+      }
+    },
+    {
+      "slug": "the-result",
+      "start": "00:07:15",
+      "end": "00:07:49",
+      "title": "what it looks like when it works",
+      "hashtags": ["#shorts"],
+      "subtitle": { "mode": "word", "burn": true, "position": "bottom" },
+      "visual": { "mode": "blur-fill" }
+    }
+  ]
+}
